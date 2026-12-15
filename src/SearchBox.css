@@ -1,0 +1,248 @@
+/* =========================
+   SEARCH BOX
+========================= */
+
+.SearchBox {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.SearchBox form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.SearchBox .MuiOutlinedInput-root {
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.SearchBox .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #0284C7;
+    border-width: 2px;
+}
+
+/* Search Button */
+
+.SearchBox form .MuiButton-root {
+    padding: 13px 28px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #0284C7, #0369A1);
+    text-transform: none;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    transition: all 0.3s ease;
+}
+
+.SearchBox form .MuiButton-root:hover {
+    background: linear-gradient(135deg, #0369A1, #075985);
+    transform: translateY(-3px);
+}
+
+.SearchBox form .MuiButton-root:disabled {
+    opacity: 0.6;
+}
+
+
+/* =========================
+   LOCATION BUTTON
+========================= */
+
+.locationButton {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #087fb5, #005f91) !important;
+    border: none !important;
+    font-weight: 600 !important;
+    padding: 12px 24px !important;
+    border-radius: 12px !important;
+    margin-top: 12px !important;
+    transition: 0.3s ease !important;
+}
+
+.locationButton:hover {
+    background: linear-gradient(135deg, #006b9e, #004d78) !important;
+    transform: translateY(-2px);
+}
+
+.locationButton:disabled {
+    opacity: 0.6 !important;
+}
+
+
+/* =========================
+   RECENT SEARCHES
+========================= */
+
+.recentCities {
+    margin-top: 25px;
+}
+
+.recentHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.recentCities h4 {
+    color: #123B63;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.recentCityList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recentCityItem {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #e3f2fd;
+    border: 1px solid #7dd3fc;
+    border-radius: 25px;
+    padding: 4px 8px;
+    transition: 0.3s ease;
+}
+
+/* City Search Button */
+
+.citySearchButton {
+    border: none;
+    background: transparent;
+    color: #075985;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.citySearchButton:hover {
+    background: #0284c7;
+    color: white;
+}
+
+/* Remove City Button */
+
+.removeCityButton {
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+.removeCityButton:hover {
+    background: #fee2e2;
+}
+
+/* Clear All Button */
+
+.clearAllButton {
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.clearAllButton:hover {
+    opacity: 0.7;
+}
+
+/* Disabled Buttons */
+
+.citySearchButton:disabled,
+.removeCityButton:disabled,
+.clearAllButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.errorMessage {
+    color: #d32f2f;
+    background-color: #ffebee;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* =========================
+   NIGHT MODE
+========================= */
+
+.main.night .recentCities h4 {
+    color: #f8fafc;
+}
+
+.main.night .recentCityItem {
+    background: #334155;
+    border-color: #475569;
+}
+
+.main.night .citySearchButton {
+    background: transparent;
+    color: #ffffff;
+}
+
+.main.night .citySearchButton:hover {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+.main.night .removeCityButton {
+    background: transparent;
+    color: #fca5a5;
+}
+
+.main.night .removeCityButton:hover {
+    background: #7f1d1d;
+    color: white;
+}
+
+.main.night .clearAllButton {
+    color: #fca5a5;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (min-width: 900px) {
+
+    .SearchBox form {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .SearchBox .MuiTextField-root {
+        width: 250px;
+    }
+
+}

@@ -1,0 +1,263 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #e0f2fe,
+        #bae6fd
+    );
+    min-height: 100vh;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+    padding: 35px 15px 15px;
+    transition: background 0.8s ease, color 0.8s ease;
+}
+
+.main h2 {
+    color: #123B63;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+.appHeader {
+    margin-bottom: 30px;
+}
+
+.appHeader h1 {
+    color: #123B63;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.appHeader p {
+    color: #0284c7;
+    font-size: 16px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.footer {
+    margin-top: auto;
+    padding: 25px 10px 5px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+@media (min-width: 900px) {
+
+    .main {
+        display: grid;
+
+        grid-template-columns: 0.8fr 1.2fr;
+
+        grid-template-areas:
+            "header header"
+            "search weather"
+            "footer footer";
+
+        align-items: center;
+        justify-items: center;
+
+        column-gap: 50px;
+        row-gap: 25px;
+
+        padding: 35px 8%;
+        max-width: 1500px;
+        margin: auto;
+    }
+
+    .appHeader {
+        grid-area: header;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .SearchBox {
+        grid-area: search;
+        width: 100%;
+    }
+
+    .InfoBox {
+        grid-area: weather;
+        width: 100%;
+    }
+
+    .footer {
+        grid-area: footer;
+        width: 100%;
+        margin-top: 30px;
+    }
+}
+
+/* Default Background */
+.main.default {
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+}
+
+/* Sunny Weather */
+.main.sunny {
+    background: linear-gradient(135deg, #7dd3fc, #bae6fd, #fef3c7);
+}
+
+/* Cloudy Weather */
+.main.cloudy {
+    background: linear-gradient(135deg, #cbd5e1, #e2e8f0, #bfdbfe);
+}
+
+/* Rainy Weather */
+.main.rainy {
+    background: linear-gradient(135deg, #64748b, #94a3b8, #cbd5e1);
+}
+
+/* Drizzle */
+.main.drizzle {
+    background: linear-gradient(135deg, #93c5fd, #bfdbfe, #dbeafe);
+}
+
+/* Thunderstorm */
+.main.stormy {
+    background: linear-gradient(135deg, #334155, #475569, #64748b);
+}
+
+/* Snow */
+.main.snowy {
+    background: linear-gradient(135deg, #e0f2fe, #f0f9ff, #cbd5e1);
+}
+
+/* Fog and Mist */
+.main.foggy {
+    background: linear-gradient(135deg, #9ca3af, #d1d5db, #e5e7eb);
+}
+
+/* DAY THEME */
+.main.day {
+    color: #17324d;
+    transition: background 0.8s ease, color 0.8s ease;
+}
+
+/* NIGHT THEME */
+.main.night {
+    color: #f1f5f9;
+    background: linear-gradient(
+        135deg,
+        #101b35,
+        #1e293b,
+        #334155
+    );
+    transition: background 0.8s ease, color 0.8s ease;
+}
+
+/* Night heading */
+.main.night .appHeader h1 {
+    color: #f8fafc;
+}
+
+.main.night .appHeader p {
+    color: #cbd5e1;
+}
+
+/* DAY THEMES */
+
+.main.sunny.day {
+    background: linear-gradient(135deg, #87CEEB, #E0F7FA);
+}
+
+.main.cloudy.day {
+    background: linear-gradient(135deg, #A7B8C8, #E2E8F0);
+}
+
+.main.rainy.day,
+.main.drizzle.day {
+    background: linear-gradient(135deg, #78909C, #CFD8DC);
+}
+
+.main.stormy.day {
+    background: linear-gradient(135deg, #546E7A, #90A4AE);
+}
+
+.main.snowy.day {
+    background: linear-gradient(135deg, #DCEEFF, #FFFFFF);
+}
+
+.main.foggy.day {
+    background: linear-gradient(135deg, #B0BEC5, #ECEFF1);
+}
+
+
+/* NIGHT THEMES */
+
+.main.sunny.night {
+    background: linear-gradient(135deg, #141E30, #243B55);
+}
+
+.main.cloudy.night {
+    background: linear-gradient(135deg, #232526, #414345);
+}
+
+.main.rainy.night,
+.main.drizzle.night {
+    background: linear-gradient(135deg, #101820, #263849);
+}
+
+.main.stormy.night {
+    background: linear-gradient(135deg, #090A0F, #252B42);
+}
+
+.main.snowy.night {
+    background: linear-gradient(135deg, #1B2735, #394B5A);
+}
+
+.main.foggy.night {
+    background: linear-gradient(135deg, #37474F, #607D8B);
+}
+
+.main.night .appHeader h1,
+.main.night .appHeader p,
+.main.night .footer {
+    color: #F8FAFC;
+}
+
+.main.night .SearchBox h4 {
+    color: #F8FAFC;
+}
+
+.main.night .recentCities button {
+    color: #FFFFFF;
+}
+
+.dayNightIcon {
+    display: inline-block;
+    margin-left: 12px;
+    font-size: 30px;
+    animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}

@@ -1,0 +1,277 @@
+/* =========================
+   WEATHER CARD
+========================= */
+
+.InfoBox {
+    text-align: center;
+    padding: 10px;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cardContainer .MuiCard-root {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #ffffff, #f0f9ff);
+    box-shadow: 0 12px 30px rgba(18, 59, 99, 0.15);
+    transition: all 0.5s ease;
+}
+
+.cardContainer .MuiCard-root:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(18, 59, 99, 0.22);
+}
+
+.cardContainer .MuiCardMedia-root {
+    height: 200px;
+}
+
+.cardContainer .MuiCardContent-root {
+    padding: 25px;
+}
+
+
+/* =========================
+   CITY INFORMATION
+========================= */
+
+.cardContainer h5 {
+    color: #123B63;
+    font-size: 27px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.cardContainer p {
+    color: #475569;
+    font-size: 14px;
+    margin: 14px 0;
+    line-height: 1.6;
+}
+
+.cardContainer svg {
+    color: #0284C7;
+    font-size: 28px;
+}
+
+.location {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* =========================
+   DATE AND TIME
+========================= */
+
+.localDateTime {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin: 15px 0;
+}
+
+.localDateTime p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    color: #475569;
+    margin: 4px 0;
+}
+
+.localDateTime svg {
+    font-size: 17px;
+    color: #0284c7;
+}
+
+
+/* =========================
+   TEMPERATURE
+========================= */
+
+.temperature {
+    font-size: 52px;
+    color: #0284c7;
+    margin: 12px 0;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.description {
+    text-transform: capitalize;
+    color: #0284c7;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   CELSIUS / FAHRENHEIT
+========================= */
+
+.unitToggle {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+
+/* =========================
+   WEATHER DETAILS
+========================= */
+
+.weatherDetails {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+    padding: 10px;
+}
+
+.detailBox {
+    background: #e0f2fe;
+    border-radius: 14px;
+    padding: 15px 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.detailBox:hover {
+    background: #bae6fd;
+    transform: translateY(-4px);
+}
+
+.detailBox span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #475569;
+}
+
+.detailBox span svg {
+    font-size: 17px;
+    color: #0284c7;
+}
+
+.detailBox h3 {
+    color: #075985;
+    font-size: 19px;
+    margin: 8px 0 0;
+    font-weight: 700;
+}
+
+/* Center the last box when alone in a row */
+.detailBox:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+}
+
+
+/* =========================
+   DAY THEME
+========================= */
+
+.InfoBox.day .MuiCard-root {
+    background: linear-gradient(180deg, #ffffff, #f0f9ff);
+    color: #17324d;
+}
+
+
+/* =========================
+   NIGHT THEME
+========================= */
+
+.InfoBox.night .MuiCard-root {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+.InfoBox.night .cardContainer h5,
+.InfoBox.night .location,
+.InfoBox.night .description,
+.InfoBox.night .localDateTime p,
+.InfoBox.night .detailBox span,
+.InfoBox.night .detailBox h3 {
+    color: #f1f5f9;
+}
+
+.InfoBox.night .temperature {
+    color: #38bdf8;
+}
+
+.InfoBox.night .detailBox {
+    background: #334155;
+}
+
+.InfoBox.night .detailBox:hover {
+    background: #475569;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets and smaller screens */
+
+@media (max-width: 768px) {
+
+    .cardContainer .MuiCard-root {
+        max-width: 450px;
+    }
+
+    .weatherDetails {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .detailBox:last-child:nth-child(3n + 1) {
+        grid-column: auto;
+    }
+
+}
+
+/* Mobile phones */
+
+@media (max-width: 400px) {
+
+    .cardContainer .MuiCardContent-root {
+        padding: 16px;
+    }
+
+    .cardContainer h5 {
+        font-size: 23px;
+    }
+
+    .temperature {
+        font-size: 42px;
+    }
+
+    .weatherDetails {
+        grid-template-columns: 1fr;
+    }
+
+    .detailBox:last-child:nth-child(3n + 1) {
+        grid-column: auto;
+    }
+
+    .detailBox {
+        padding: 13px;
+    }
+
+}
