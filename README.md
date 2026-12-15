@@ -2,6 +2,9 @@
 
 SkyCast is a responsive weather application built using React.js and Material UI. It provides real-time weather information for cities around the world, along with dynamic weather themes and location-based weather detection.
 
+🌐 **Live Demo:** https://skycast-r3sx.onrender.com  
+💻 **GitHub Repository:** https://github.com/Satkaran-Singh/SkyCast
+
 ## ✨ Features
 
 - **City Search:** Search for weather information by city name.
@@ -27,49 +30,70 @@ SkyCast is a responsive weather application built using React.js and Material UI
 - Browser Geolocation API
 - Local Storage
 
+## 📸 Screenshots
+
+### Main Interface
+![SkyCast Home](screenshots/home.png)
+
+### Weather Information
+![Weather Details](screenshots/weather.png)
+
+### Mobile Responsive View
+![Mobile View](screenshots/mobile.png)
+
 ## ⚙️ Installation and Setup
 
-1. Clone the repository:
+Follow these steps to run SkyCast locally.
 
-   ```bash
-   git clone https://github.com/Satkaran-Singh/SkyCast
-   ```
+**1. Clone the repository**
 
-2. Navigate to the project directory:
+```bash
+git clone https://github.com/Satkaran-Singh/SkyCast.git
+```
 
-   ```bash
-   cd skycast
-   ```
+**2. Navigate to the project directory**
 
-3. Install dependencies:
+```bash
+cd SkyCast
+```
 
-   ```bash
-   npm install
-   ```
+**3. Install dependencies**
 
-4. Create a `.env.local` file in the project root and add your OpenWeather API key:
+```bash
+npm install
+```
 
-   ```env
-   VITE_OPENWEATHER_API_KEY=your_api_key_here
-   ```
+**4. Configure the API key**
 
-5. Start the development server:
+Create a `.env.local` file in the project root and add your OpenWeather API key:
 
-   ```bash
-   npm run dev
-   ```
+```env
+VITE_OPENWEATHER_API_KEY=your_api_key_here
+```
 
-6. Open the local URL displayed in your terminal.
+**5. Start the development server**
+
+```bash
+npm run dev
+```
+
+**6. Open the local URL**
+
+Open the URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
 
 ## 🏗️ Production Build
 
-To create a production build:
+To create an optimized production build:
 
 ```bash
 npm run build
 ```
 
-To preview the production build:
+To preview the production build locally:
 
 ```bash
 npm run preview
@@ -79,7 +103,9 @@ npm run preview
 
 Weather information is provided by the [OpenWeather API](https://openweathermap.org/api).
 
-An API key is required to run the application.
+An API key is required to run the application locally.
+
+**Note:** Keep your actual API key out of GitHub. The `.env.local` file should remain untracked.
 
 ## 📌 Future Improvements
 
