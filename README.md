@@ -32,7 +32,7 @@ SkyCast is a responsive weather application built using React.js and Material UI
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Satkaran-Singh/SkyCast/edit/main/README.md
+   git clone https://github.com/Satkaran-Singh/SkyCast
    ```
 
 2. Navigate to the project directory:
