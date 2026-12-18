@@ -35,7 +35,7 @@ SkyCast is a responsive weather application built using React.js and Material UI
 ### Main Interface
 ![SkyCast Home](screenshots/home.png)
 
-### Weather Information                                                                                          ### Mobile Responsive View
+### Weather Information                                                                                          Mobile Responsive View
 ![Weather Details](screenshots/weather.png)                                                                      ![Mobile View](screenshots/mobile.png)
 
 
